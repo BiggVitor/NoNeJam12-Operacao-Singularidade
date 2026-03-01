@@ -1,0 +1,3 @@
+//draw_text(x, y, state)
+
+draw_sprite_ext(sprite_index, image_index, x, y - z, drawScaleX, drawScaleY, image_angle, image_blend, image_alpha);

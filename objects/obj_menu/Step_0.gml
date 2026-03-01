@@ -1,0 +1,4 @@
+
+switch_options();
+
+fullscreen();

@@ -1,0 +1,10 @@
+draw = true;
+screenShake(5);
+obj_camera.target = obj_player;
+create_trail(guardian.sprite_index, 0.01, 0.02, .02);
+create_trail(, .01, 0.02, 0.02);
+guardian.alarm[0] = FPS;
+guardian.state = "recuperando";
+image_speed = 0;
+image_index = image_number-1;
+audio_play_sound(snd_scream, 0, 0, global.volume);

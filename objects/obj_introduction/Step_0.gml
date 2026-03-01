@@ -1,0 +1,1 @@
+transition = lerp(transition, transitionMax, 0.1);
